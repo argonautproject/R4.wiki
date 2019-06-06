@@ -1,1 +1,10 @@
-Welcome to the R4 wiki!
+use Postman version 7+ for best results. 
+
+1. You need to create an environment with these two variables:
+   - uri = base url  (e.g. 'http://test.fhir.org/r4')
+   - patient = Patient resource id  (e.g.  '123')
+1. Click on the Button below to import Collection and run tests scripts starting with patient either as individual requests or using Postman Runner.
+   - Note that the Collection will add javsacript as a string to your global variables to reuse for all subsequent test
+
+
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/26da0121ec41d5c98d98)
