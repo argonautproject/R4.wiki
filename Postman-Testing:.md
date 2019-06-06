@@ -8,3 +8,5 @@ use Postman version 7+ for best results.
 
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/26da0121ec41d5c98d98)
+
+Collection link to manually import: `https://www.getpostman.com/collections/26da0121ec41d5c98d98`
