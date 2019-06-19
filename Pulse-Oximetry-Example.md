@@ -1,4 +1,5 @@
-This Pulse Oximetry example is 
+This Pulse Oximetry example is shown below ( and can be fetched from here: GET
+http://wildfhir4.aegis.net/fhir4-0-0/Observation/satO2-fio2)
 1. Based on FHIR Oxygen Sat Profile
 1. Adds 59408-5 Oxygen saturation in Arterial blood by Pulse oximetry as an additional observation code
 1. Add Optional component for Inspired Oxygen Concentration
