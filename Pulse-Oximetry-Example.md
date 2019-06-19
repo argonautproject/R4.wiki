@@ -12,7 +12,7 @@ This Pulse Oximetry example is
 ~~~json
 {
    "resourceType":"Observation",
-   "id":"satO2",
+   "id":"satO2-fio2",
    "meta":{
       "profile":[
          "http://hl7.org/fhir/StructureDefinition/vitalsigns"
