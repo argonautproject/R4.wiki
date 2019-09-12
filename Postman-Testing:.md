@@ -6,6 +6,9 @@ use Postman version 7+ for best results.
 1. Click on the Button below to import Collection and run tests scripts starting with patient either as individual requests or using Postman Runner.
    - Note that the Collection will add javsacript as a string to your global variables to reuse for all subsequent test
 
+using this test data:
+
+See Collection on Public Server:  https://documenter.getpostman.com/view/1447203/SVmsTzP4
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/26da0121ec41d5c98d98)
 
