@@ -10,7 +10,7 @@ use Postman version 7+ for best results.
 
 Synthea data for all resources except Docref on FHIR HAPI Reference Implementation:http://hapi.fhir.org/baseR4
 
-Patient id: 8b42051b-e45b-4032-926a-747affe4e09d  
+Patient id: 170355  
 
 - [Patient Bundle](https://github.com/argonautproject/R4/blob/master/sprint_notes/test_bundle_1.json)
 - [Provenance Bundle](https://github.com/argonautproject/R4/blob/master/sprint_notes/test_bundle_0.json)
