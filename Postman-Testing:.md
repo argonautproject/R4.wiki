@@ -7,7 +7,7 @@ use Postman version 7+ for best results.
    - Note that the Collection will add javsacript as a string to your global variables to reuse for all subsequent test
 
 using this test data:
- - [Patient;](../../blob/master/sprint_notes/test_bundle_0.json)
+ - [Patient;](https://github.com/argonautproject/R4/blob/master/sprint_notes/test_bundle_0.json)
 
 See Collection on Public Server:  https://documenter.getpostman.com/view/1447203/SVmsTzP4
 
