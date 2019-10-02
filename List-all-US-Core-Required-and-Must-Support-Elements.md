@@ -1,6 +1,8 @@
 ## List all US Core Required and Must Support Elements
 
-CSV version available here:  
+Note that this DOES NOT consider the [FHIR Observation Vitals elements](http://build.fhir.org/observation-vitalsigns.html) since they are not defined in US Core.
+
+[**CSV version**](https://github.com/argonautproject/R4/blob/master/conf_summary.csv)  
 
 
 
