@@ -1,5 +1,7 @@
 ## List all US Core Required and Must Support Elements
 
+CSV version available here:  
+
 
 
 |Type|Profile|Element|isRequired|isMustSupport|
